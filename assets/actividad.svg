@@ -1,89 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="404" viewBox="0 0 900 404" role="img" shape-rendering="crispEdges">
-<title>895 commits en cinco proyectos, de mar a dic de 2026. Bourgelat: 605, VidrioSystem: 110, Radicado: 92, Tienda SENA y PreB: 88. Por mes: mar 28, abr 15, may 9, jun 16, jul 66, ago 96, sep 112, oct 228, nov 147, dic 178.</title>
-<style>
-.b{transform-origin:0 356px;animation:b .7s steps(12) backwards}
-.h{transform-box:fill-box;transform-origin:left;animation:h .7s steps(12) backwards}
-@keyframes b{from{transform:scaleY(0)}}
-@keyframes h{from{transform:scaleX(0)}}
-@media (prefers-reduced-motion:reduce){.b,.h{animation:none}}
-</style>
-<rect x="1" y="1" width="898" height="402" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
-<text x="28.0" y="64.0" font-family="'Courier New', Courier, monospace" font-size="44" fill="#e6edf3" font-weight="bold">895</text>
-<text x="123.0" y="64.0" font-family="'Courier New', Courier, monospace" font-size="20" fill="#e6edf3" >commits en cinco proyectos</text>
-<text x="28.0" y="94.0" font-family="'Courier New', Courier, monospace" font-size="16" fill="#8b949e" >Por mes, de marzo al 15 de dic. de 2026</text>
-<line x1="64" x2="560" y1="356.0" y2="356.0" stroke="#484f58"/>
-<text x="54.0" y="361.0" font-family="'Courier New', Courier, monospace" font-size="15" fill="#8b949e" text-anchor="end">0</text>
-<line x1="64" x2="560" y1="268.0" y2="268.0" stroke="#21262d"/>
-<text x="54.0" y="273.0" font-family="'Courier New', Courier, monospace" font-size="15" fill="#8b949e" text-anchor="end">100</text>
-<line x1="64" x2="560" y1="180.0" y2="180.0" stroke="#21262d"/>
-<text x="54.0" y="185.0" font-family="'Courier New', Courier, monospace" font-size="15" fill="#8b949e" text-anchor="end">200</text>
-<g class="b" style="animation-delay:0.00s">
-<rect x="76.8" y="331.4" width="24" height="22.6" fill="#388bfd"/>
-</g>
-<text x="88.8" y="380.0" font-family="'Courier New', Courier, monospace" font-size="15" fill="#8b949e" text-anchor="middle">mar</text>
-<text x="88.8" y="323.4" font-family="'Courier New', Courier, monospace" font-size="16" fill="#e6edf3" text-anchor="middle" font-weight="bold" stroke="#0d1117" stroke-width="6" paint-order="stroke">28</text>
-<g class="b" style="animation-delay:0.08s">
-<rect x="126.4" y="342.8" width="24" height="11.2" fill="#388bfd"/>
-</g>
-<text x="138.4" y="380.0" font-family="'Courier New', Courier, monospace" font-size="15" fill="#8b949e" text-anchor="middle">abr</text>
-<g class="b" style="animation-delay:0.16s">
-<rect x="176.0" y="348.1" width="24" height="5.9" fill="#388bfd"/>
-</g>
-<text x="188.0" y="380.0" font-family="'Courier New', Courier, monospace" font-size="15" fill="#8b949e" text-anchor="middle">may</text>
-<g class="b" style="animation-delay:0.24s">
-<rect x="225.6" y="341.9" width="24" height="12.1" fill="#388bfd"/>
-</g>
-<text x="237.6" y="380.0" font-family="'Courier New', Courier, monospace" font-size="15" fill="#8b949e" text-anchor="middle">jun</text>
-<g class="b" style="animation-delay:0.32s">
-<rect x="275.2" y="298.8" width="24" height="55.2" fill="#388bfd"/>
-<rect x="275.2" y="297.9" width="24" height="1.5" fill="#2ea043"/>
-</g>
-<text x="287.2" y="380.0" font-family="'Courier New', Courier, monospace" font-size="15" fill="#8b949e" text-anchor="middle">jul</text>
-<g class="b" style="animation-delay:0.40s">
-<rect x="324.8" y="283.8" width="24" height="70.2" fill="#388bfd"/>
-<rect x="324.8" y="279.4" width="24" height="2.4" fill="#2ea043"/>
-<rect x="324.8" y="271.5" width="24" height="5.9" fill="#db6d28"/>
-</g>
-<text x="336.8" y="380.0" font-family="'Courier New', Courier, monospace" font-size="15" fill="#8b949e" text-anchor="middle">ago</text>
-<g class="b" style="animation-delay:0.48s">
-<rect x="374.4" y="342.8" width="24" height="11.2" fill="#388bfd"/>
-<rect x="374.4" y="261.8" width="24" height="79.0" fill="#a371f7"/>
-<rect x="374.4" y="257.4" width="24" height="2.4" fill="#db6d28"/>
-</g>
-<text x="386.4" y="380.0" font-family="'Courier New', Courier, monospace" font-size="15" fill="#8b949e" text-anchor="middle">sep</text>
-<g class="b" style="animation-delay:0.56s">
-<rect x="424.0" y="157.1" width="24" height="196.9" fill="#388bfd"/>
-<rect x="424.0" y="155.4" width="24" height="1.5" fill="#db6d28"/>
-</g>
-<text x="436.0" y="380.0" font-family="'Courier New', Courier, monospace" font-size="15" fill="#8b949e" text-anchor="middle">oct</text>
-<text x="436.0" y="147.4" font-family="'Courier New', Courier, monospace" font-size="16" fill="#e6edf3" text-anchor="middle" font-weight="bold" stroke="#0d1117" stroke-width="6" paint-order="stroke">228</text>
-<g class="b" style="animation-delay:0.64s">
-<rect x="473.6" y="228.4" width="24" height="125.6" fill="#388bfd"/>
-<rect x="473.6" y="226.6" width="24" height="1.5" fill="#db6d28"/>
-</g>
-<text x="485.6" y="380.0" font-family="'Courier New', Courier, monospace" font-size="15" fill="#8b949e" text-anchor="middle">nov</text>
-<g class="b" style="animation-delay:0.72s">
-<rect x="523.2" y="352.5" width="24" height="1.5" fill="#388bfd"/>
-<rect x="523.2" y="261.0" width="24" height="89.5" fill="#2ea043"/>
-<rect x="523.2" y="199.4" width="24" height="59.6" fill="#db6d28"/>
-</g>
-<text x="535.2" y="380.0" font-family="'Courier New', Courier, monospace" font-size="15" fill="#8b949e" text-anchor="middle">dic</text>
-<text x="535.2" y="191.4" font-family="'Courier New', Courier, monospace" font-size="16" fill="#e6edf3" text-anchor="middle" font-weight="bold" stroke="#0d1117" stroke-width="6" paint-order="stroke">178</text>
-<text x="604.0" y="136.0" font-family="'Courier New', Courier, monospace" font-size="16" fill="#8b949e" >Por proyecto</text>
-<text x="604.0" y="172.0" font-family="'Courier New', Courier, monospace" font-size="17" fill="#e6edf3" >Bourgelat</text>
-<text x="872.0" y="172.0" font-family="'Courier New', Courier, monospace" font-size="17" fill="#e6edf3" text-anchor="end" font-weight="bold">605</text>
-<rect x="604" y="182" width="268" height="8" fill="#21262d"/>
-<rect class="h" style="animation-delay:0.60s" x="604" y="182" width="268.0" height="8" fill="#388bfd"/>
-<text x="604.0" y="224.0" font-family="'Courier New', Courier, monospace" font-size="17" fill="#e6edf3" >VidrioSystem</text>
-<text x="872.0" y="224.0" font-family="'Courier New', Courier, monospace" font-size="17" fill="#e6edf3" text-anchor="end" font-weight="bold">110</text>
-<rect x="604" y="234" width="268" height="8" fill="#21262d"/>
-<rect class="h" style="animation-delay:0.72s" x="604" y="234" width="48.7" height="8" fill="#2ea043"/>
-<text x="604.0" y="276.0" font-family="'Courier New', Courier, monospace" font-size="17" fill="#e6edf3" >Radicado</text>
-<text x="872.0" y="276.0" font-family="'Courier New', Courier, monospace" font-size="17" fill="#e6edf3" text-anchor="end" font-weight="bold">92</text>
-<rect x="604" y="286" width="268" height="8" fill="#21262d"/>
-<rect class="h" style="animation-delay:0.84s" x="604" y="286" width="40.8" height="8" fill="#a371f7"/>
-<text x="604.0" y="328.0" font-family="'Courier New', Courier, monospace" font-size="17" fill="#e6edf3" >Tienda SENA y PreB</text>
-<text x="872.0" y="328.0" font-family="'Courier New', Courier, monospace" font-size="17" fill="#e6edf3" text-anchor="end" font-weight="bold">88</text>
-<rect x="604" y="338" width="268" height="8" fill="#21262d"/>
-<rect class="h" style="animation-delay:0.96s" x="604" y="338" width="39.0" height="8" fill="#db6d28"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title>878 commits. Por mes, de marzo al 15 de diciembre de 2026</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#388bfd" stop-opacity=".35"/><stop offset="1" stop-color="#388bfd" stop-opacity="0"/></linearGradient></defs>
+<rect x=".5" y=".5" width="899" height="309" rx="10" fill="#0d1117" stroke="#30363d"/>
+<text x="28.0" y="48.0" font-size="28" fill="#f0f6fc" font-weight="600">878 commits</text>
+<text x="28.0" y="74.0" font-size="15" fill="#9198a1" >Por mes, de marzo al 15 de diciembre de 2026</text>
+<line x1="44" x2="856" y1="262" y2="262" stroke="#30363d"/>
+<path d="M44.0,243.6 C74.1,246.9 104.1,252.1 134.2,253.4 C164.3,254.8 194.4,256.1 224.4,256.1 C254.5,256.1 284.6,254.2 314.7,251.5 C344.7,248.8 374.8,226.8 404.9,218.6 C435.0,210.4 465.0,203.4 495.1,198.8 C525.2,194.3 555.3,194.5 585.3,188.3 C615.4,182.1 645.5,112.0 675.6,112.0 C705.6,112.0 735.7,165.3 765.8,165.3 C795.9,165.3 825.9,158.3 856.0,154.8 L856,262 L44,262Z" fill="url(#g)"/>
+<path d="M44.0,243.6 C74.1,246.9 104.1,252.1 134.2,253.4 C164.3,254.8 194.4,256.1 224.4,256.1 C254.5,256.1 284.6,254.2 314.7,251.5 C344.7,248.8 374.8,226.8 404.9,218.6 C435.0,210.4 465.0,203.4 495.1,198.8 C525.2,194.3 555.3,194.5 585.3,188.3 C615.4,182.1 645.5,112.0 675.6,112.0 C705.6,112.0 735.7,165.3 765.8,165.3 C795.9,165.3 825.9,158.3 856.0,154.8" fill="none" stroke="#388bfd" stroke-width="3" stroke-linecap="round"/>
+<text x="44.0" y="288.0" font-size="14" fill="#9198a1" text-anchor="middle">mar</text>
+<circle cx="44.0" cy="243.6" r="5" fill="#388bfd" stroke="#0d1117" stroke-width="2"/>
+<text x="44.0" y="230.6" font-size="15" fill="#f0f6fc" text-anchor="middle" font-weight="600">28</text>
+<text x="134.2" y="288.0" font-size="14" fill="#9198a1" text-anchor="middle">abr</text>
+<text x="224.4" y="288.0" font-size="14" fill="#9198a1" text-anchor="middle">may</text>
+<text x="314.7" y="288.0" font-size="14" fill="#9198a1" text-anchor="middle">jun</text>
+<text x="404.9" y="288.0" font-size="14" fill="#9198a1" text-anchor="middle">jul</text>
+<text x="495.1" y="288.0" font-size="14" fill="#9198a1" text-anchor="middle">ago</text>
+<text x="585.3" y="288.0" font-size="14" fill="#9198a1" text-anchor="middle">sep</text>
+<text x="675.6" y="288.0" font-size="14" fill="#9198a1" text-anchor="middle">oct</text>
+<circle cx="675.6" cy="112.0" r="5" fill="#388bfd" stroke="#0d1117" stroke-width="2"/>
+<text x="675.6" y="99.0" font-size="15" fill="#f0f6fc" text-anchor="middle" font-weight="600">228</text>
+<text x="765.8" y="288.0" font-size="14" fill="#9198a1" text-anchor="middle">nov</text>
+<text x="856.0" y="288.0" font-size="14" fill="#9198a1" text-anchor="middle">dic</text>
+<circle cx="856.0" cy="154.8" r="5" fill="#388bfd" stroke="#0d1117" stroke-width="2"/>
+<text x="856.0" y="141.8" font-size="15" fill="#f0f6fc" text-anchor="middle" font-weight="600">163</text>
 </svg>
