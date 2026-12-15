@@ -3,6 +3,10 @@
 </div>
 
 <p align="center">
+  <b>Desarrollador full stack</b> &nbsp;|&nbsp; React · Node.js · Python · PostgreSQL
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/rom%C3%A1n-bola%C3%B1os"><img src="https://img.shields.io/badge/LinkedIn-Román_Bolaños-58a6ff?style=for-the-badge&labelColor=0d1117" alt="LinkedIn de Román Bolaños" /></a>
   <a href="https://bourgelat.co"><img src="https://img.shields.io/badge/Bourgelat-bourgelat.co-3fb950?style=for-the-badge&labelColor=0d1117" alt="Sitio de Bourgelat" /></a>
   <a href="https://vidriosystem.co"><img src="https://img.shields.io/badge/VidrioSystem-vidriosystem.co-bc8cff?style=for-the-badge&labelColor=0d1117" alt="Sitio de VidrioSystem" /></a>
@@ -57,11 +61,25 @@ Aplicación de escritorio con inicio de sesión, roles de administrador y cajero
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## Tecnologías
+## Actividad
 
 <div align="center">
-  <img src="./assets/stack.svg" width="100%" alt="Frontend: React, TypeScript, Next.js, Tailwind CSS, TanStack Query, HTML y CSS. Backend: Node.js, Express, Python, PostgreSQL, Supabase y JWT. Herramientas: Git y GitHub, Docker, GitHub Actions, AWS, Playwright y Vitest." />
+  <img src="./assets/actividad.svg" width="100%" alt="895 commits en cinco proyectos, de mar a dic de 2026. Bourgelat: 605, VidrioSystem: 110, Radicado: 92, Tienda SENA y PreB: 88. Por mes: mar 28, abr 15, may 9, jun 16, jul 66, ago 96, sep 112, oct 228, nov 147, dic 178." />
 </div>
+
+<sub>Mis commits en el historial de cada proyecto, sin contar merges. Varios repositorios son privados.</sub>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## Tecnologías
+
+| Área | Con qué trabajo |
+|------|-----------------|
+| **Frontend** | React · TypeScript · Next.js · Tailwind CSS · TanStack Query |
+| **Backend** | Node.js · Express · Python · APIs REST · JWT |
+| **Bases de datos** | PostgreSQL · Supabase |
+| **Nube y despliegue** | Docker · GitHub Actions · AWS · Cloudflare |
+| **Pruebas** | Vitest · Playwright |
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
@@ -69,6 +87,7 @@ Aplicación de escritorio con inicio de sesión, roles de administrador y cajero
 
 | Programa | Institución | Estado |
 |----------|-------------|--------|
+| Ingeniería de Software, por homologación | FET, Rivera (Huila) | Inicia en febrero de 2027 |
 | Tecnólogo en Desarrollo de Software | Universidad Surcolombiana (USCO) | Graduado, julio de 2026 |
 | Tecnología en Análisis y Desarrollo de Software (ADSO) | SENA, Neiva | En curso, hasta octubre de 2027 |
 
