@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/rom%C3%A1n-bola%C3%B1os"><img src="https://img.shields.io/badge/LinkedIn-Román_Bolaños-58a6ff?style=for-the-badge&labelColor=0d1117" alt="LinkedIn de Román Bolaños" /></a>
   <a href="https://bourgelat.co"><img src="https://img.shields.io/badge/Bourgelat-bourgelat.co-3fb950?style=for-the-badge&labelColor=0d1117" alt="Sitio de Bourgelat" /></a>
-  <a href="https://radicado.co"><img src="https://img.shields.io/badge/Radicado-radicado.co-bc8cff?style=for-the-badge&labelColor=0d1117" alt="Sitio de Radicado" /></a>
+  <a href="https://vidriosystem.co"><img src="https://img.shields.io/badge/VidrioSystem-vidriosystem.co-bc8cff?style=for-the-badge&labelColor=0d1117" alt="Sitio de VidrioSystem" /></a>
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -17,8 +17,8 @@ Desarrollo de Software** en la Universidad Surcolombiana y estoy cursando **ADSO
 
 Hago aplicaciones web para negocios, desde la base de datos hasta la pantalla. La principal es
 **[Bourgelat](https://bourgelat.co)**, un sistema para clínicas veterinarias que ya está en uso.
-También hago **[Radicado](https://radicado.co)**, que arma los documentos que un contratista
-entrega cada mes. Yo mismo hablo con los usuarios y les doy soporte.
+También hago **[VidrioSystem](https://vidriosystem.co)** con Sergio Majé, un sistema de inventario,
+cotizaciones y producción para vidrierías. Yo mismo hablo con los usuarios y les doy soporte.
 
 **Disponible para trabajo remoto o en Neiva.**
 
@@ -32,16 +32,24 @@ Sistema de gestión para clínicas veterinarias: agenda, historias clínicas, in
 - Datos aislados por clínica (multi-tenant) y facturación electrónica por API
 - `React` `Node.js` `Express` `PostgreSQL` `Docker` · código privado
 
-### [Radicado](https://radicado.co) · generador en beta
-Informe de actividades, cuenta de cobro y seguridad social para contratistas en Colombia.
-- Llena las plantillas Word y Excel de cada entidad sin dañar el formato
-- IA con la API de Claude y respuestas validadas, para que no invente datos
-- `Next.js` `TypeScript` `PostgreSQL` `Supabase` · código privado
+### [VidrioSystem](https://vidriosystem.co) · en producción · [ver código](https://github.com/SergioMaje/VidrioSystem)
+Sistema para vidrierías: inventario, cotizaciones y órdenes de producción. En equipo con Sergio Majé.
+- Calcula los materiales y el costo de ventanas, puertas y divisiones según las medidas
+- Avisa cuando un material baja del mínimo y lo descuenta al producir
+- `React` `TypeScript` `Supabase` `PostgreSQL` `Docker` `Cloudflare`
 
 ### [PreB](https://github.com/romanlabs/hackathon-aws) · [ver demo](https://main.d2nng3y4qx2dan.amplifyapp.com)
 Le dice a un restaurante qué comprar y cuánto preparar mañana. Hackathon "AWS desde Cero", en equipo con Sergio Majé.
 - API REST en Python con pruebas automatizadas, y portal en React
 - `Python` `React` `TypeScript` `AWS Lambda` `DynamoDB` `SageMaker`
+
+## Otros proyectos
+
+### [Radicado](https://radicado.co) · generador en beta
+Informe de actividades, cuenta de cobro y seguridad social para contratistas en Colombia.
+- Llena las plantillas Word y Excel de cada entidad sin dañar el formato
+- IA con la API de Claude y respuestas validadas, para que no invente datos
+- `Next.js` `TypeScript` `PostgreSQL` `Supabase` · código privado
 
 ### [Sistema de inventario](https://github.com/romanlabs/sistema-inventario-profesional)
 Aplicación de escritorio con inicio de sesión, roles de administrador y cajero, productos y ventas.
