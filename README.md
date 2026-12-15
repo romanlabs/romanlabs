@@ -70,7 +70,7 @@ Aplicación de escritorio con inicio de sesión, roles de administrador y cajero
 | Programa | Institución | Estado |
 |----------|-------------|--------|
 | Tecnólogo en Desarrollo de Software | Universidad Surcolombiana (USCO) | Graduado, julio de 2026 |
-| Tecnología en Análisis y Desarrollo de Software (ADSO) | SENA, Neiva | En curso, hasta junio de 2027 |
+| Tecnología en Análisis y Desarrollo de Software (ADSO) | SENA, Neiva | En curso, hasta octubre de 2027 |
 
 <br />
 
