@@ -3,80 +3,66 @@
 </div>
 
 <p align="center">
-  <a href="https://github.com/romanlabs?tab=followers"><img src="https://img.shields.io/github/followers/romanlabs?style=for-the-badge&label=Seguidores&labelColor=0d1117&color=58a6ff" alt="Seguidores en GitHub" /></a>
-  <img src="https://komarev.com/ghpvc/?username=romanlabs&label=Visitas&color=58a6ff&style=for-the-badge" alt="Visitas al perfil" />
+  <a href="https://www.linkedin.com/in/rom%C3%A1n-bola%C3%B1os"><img src="https://img.shields.io/badge/LinkedIn-Román_Bolaños-58a6ff?style=for-the-badge&labelColor=0d1117" alt="LinkedIn de Román Bolaños" /></a>
+  <a href="https://bourgelat.co"><img src="https://img.shields.io/badge/Bourgelat-bourgelat.co-3fb950?style=for-the-badge&labelColor=0d1117" alt="Sitio de Bourgelat" /></a>
+  <a href="https://radicado.co"><img src="https://img.shields.io/badge/Radicado-radicado.co-bc8cff?style=for-the-badge&labelColor=0d1117" alt="Sitio de Radicado" /></a>
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
 ## Sobre mí
 
-**Tecnólogo en Desarrollo de Software** de la Universidad Surcolombiana (USCO) y aprendiz del
-tecnólogo en **Análisis y Desarrollo de Software (ADSO)** en el SENA.
+Soy desarrollador de software full stack y vivo en Neiva, Huila. Me gradué como **Tecnólogo en
+Desarrollo de Software** en la Universidad Surcolombiana y estoy cursando **ADSO** en el SENA.
 
-Me interesa el desarrollo de software, las bases de datos y la creación de soluciones digitales
-para problemas reales. Actualmente soy **cofundador** de **[Bourgelat](https://bourgelat.co)**, una
-plataforma SaaS multi-tenant para clínicas veterinarias que construyo con un compañero de la USCO;
-desarrollo **[Radicado](https://radicado.co)**, una herramienta con IA para
-contratistas de prestación de servicios en Colombia, y soy **Tech Lead** del equipo del proyecto
-formativo Bourgelat.com en el SENA.
+Hago aplicaciones web para negocios, desde la base de datos hasta la pantalla. La principal es
+**[Bourgelat](https://bourgelat.co)**, un sistema para clínicas veterinarias que ya está en uso.
+También hago **[Radicado](https://radicado.co)**, que arma los documentos que un contratista
+entrega cada mes. Yo mismo hablo con los usuarios y les doy soporte.
 
-Me caracterizo por ser responsable, comprometido y con disposición para aprender.
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## Stack
-
-<div align="center">
-  <img src="./assets/stack.svg" width="100%" alt="Frontend: React, Vite, Tailwind CSS, TanStack Query, Zustand, HTML y CSS. Backend: Node.js, Express, Sequelize, PostgreSQL, JWT y bcrypt. Herramientas: Git y GitHub, Docker, Playwright, Jest, Python y Java." />
-</div>
+**Disponible para trabajo remoto o en Neiva.**
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
 ## Proyectos
 
-| Proyecto | Descripción | Tecnologías |
-|----------|-------------|-------------|
-| [bourgelat](https://github.com/romanlabs/bourgelat) · [bourgelat.co](https://bourgelat.co) | SaaS multi-tenant de gestión veterinaria en producción: agenda, pacientes, historias clínicas, inventario, caja y facturación | React, Vite, Node.js, Express, PostgreSQL, Docker, Render, Cloudflare |
-| [Radicado](https://radicado.co) | Documentos del mes para contratistas en Colombia: informe de actividades con IA, cuenta de cobro, certificación del supervisor y declaración de retención, en el formato de cada entidad (Word y Excel); consulta de contratos en SECOP II y calculadoras de seguridad social y retención en la fuente | Next.js, TypeScript, Tailwind CSS, Supabase, Claude API |
-| [Bourgelat.com](https://github.com/StivenFerreira09/Bourgelat.com) | Proyecto formativo en equipo del SENA (ficha 3239137), donde soy Tech Lead; con pipeline de integración continua | Node.js, Jest, ESLint, GitHub Actions |
-| [sistema-inventario-profesional](https://github.com/romanlabs/sistema-inventario-profesional) | Sistema de inventario con login, roles (admin y cajero) y base de datos SQLite | Python, SQLite |
-| [RomanBolanos-Git.github.io](https://github.com/romanlabs/RomanBolanos-Git.github.io) | Portafolio profesional | JavaScript, HTML, CSS |
+### [Bourgelat](https://bourgelat.co) · en producción
+Sistema de gestión para clínicas veterinarias: agenda, historias clínicas, inventario, caja y facturación.
+- Usuarios, roles y permisos, notificaciones y registro de auditoría
+- Datos aislados por clínica (multi-tenant) y facturación electrónica por API
+- `React` `Node.js` `Express` `PostgreSQL` `Docker` · código privado
+
+### [Radicado](https://radicado.co) · generador en beta
+Informe de actividades, cuenta de cobro y seguridad social para contratistas en Colombia.
+- Llena las plantillas Word y Excel de cada entidad sin dañar el formato
+- IA con la API de Claude y respuestas validadas, para que no invente datos
+- `Next.js` `TypeScript` `PostgreSQL` `Supabase` · código privado
+
+### [PreB](https://github.com/romanlabs/hackathon-aws) · [ver demo](https://main.d2nng3y4qx2dan.amplifyapp.com)
+Le dice a un restaurante qué comprar y cuánto preparar mañana. Hackathon "AWS desde Cero", en equipo con Sergio Majé.
+- API REST en Python con pruebas automatizadas, y portal en React
+- `Python` `React` `TypeScript` `AWS Lambda` `DynamoDB` `SageMaker`
+
+### [Sistema de inventario](https://github.com/romanlabs/sistema-inventario-profesional)
+Aplicación de escritorio con inicio de sesión, roles de administrador y cajero, productos y ventas.
+- `Python` `SQLite`
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-<details>
-<summary><b>Formación</b></summary>
-<br />
+## Tecnologías
 
-| Institución | Programa | Estado |
-|-------------|----------|--------|
-| SENA — Centro de la Industria, la Empresa y los Servicios (Neiva) | Tecnólogo en Análisis y Desarrollo de Software (ADSO) | En formación (etapa lectiva) |
-| Universidad Surcolombiana (USCO) | Tecnólogo en Desarrollo de Software | Graduado (julio de 2026) |
+<div align="center">
+  <img src="./assets/stack.svg" width="100%" alt="Frontend: React, TypeScript, Next.js, Tailwind CSS, TanStack Query, HTML y CSS. Backend: Node.js, Express, Python, PostgreSQL, Supabase y JWT. Herramientas: Git y GitHub, Docker, GitHub Actions, AWS, Playwright y Vitest." />
+</div>
 
-</details>
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-<details>
-<summary><b>Qué estoy trabajando ahora</b></summary>
-<br />
+## Formación
 
-- Arquitectura multi-tenant con aislamiento de datos por clínica
-- Documentación de software: requisitos, dominio (DDD) y decisiones de arquitectura (ADR)
-- Seguridad: autenticación con JWT, contraseñas con bcrypt y control de acceso por roles
-- Protección de datos personales bajo la Ley 1581 de 2012
-- Pruebas automatizadas e integración continua
-- Integración de IA (Claude API) con salidas validadas y verificables en Radicado
-
-</details>
-
-<details>
-<summary><b>Objetivo</b></summary>
-<br />
-
-Seguir fortaleciendo mis conocimientos en programación y desarrollo de software para aportar
-en proyectos reales y crecer profesionalmente.
-
-</details>
+| Programa | Institución | Estado |
+|----------|-------------|--------|
+| Tecnólogo en Desarrollo de Software | Universidad Surcolombiana (USCO) | Graduado, julio de 2026 |
+| Tecnología en Análisis y Desarrollo de Software (ADSO) | SENA, Neiva | En curso, hasta junio de 2027 |
 
 <br />
 
