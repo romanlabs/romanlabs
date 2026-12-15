@@ -61,6 +61,16 @@ Aplicación de escritorio con inicio de sesión, roles de administrador y cajero
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
+## Actividad
+
+<div align="center">
+  <img src="./assets/actividad.svg" width="100%" alt="895 commits en cinco proyectos, de mar a dic de 2026. Bourgelat: 605, VidrioSystem: 110, Radicado: 92, Tienda SENA y PreB: 88. Por mes: mar 28, abr 15, may 9, jun 16, jul 66, ago 96, sep 112, oct 228, nov 147, dic 178." />
+</div>
+
+<sub>Mis commits en el historial de cada proyecto, sin contar merges. Varios repositorios son privados.</sub>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
 ## Tecnologías
 
 | Área | Con qué trabajo |
