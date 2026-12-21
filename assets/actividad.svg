@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
-<title>878 commits. Por mes, de marzo al 15 de diciembre de 2026</title>
+<title>898 commits. Por mes, de marzo al 21 de diciembre de 2026</title>
 <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#388bfd" stop-opacity=".35"/><stop offset="1" stop-color="#388bfd" stop-opacity="0"/></linearGradient></defs>
 <rect x=".5" y=".5" width="899" height="309" rx="10" fill="#0d1117" stroke="#30363d"/>
-<text x="28.0" y="48.0" font-size="28" fill="#f0f6fc" font-weight="600">878 commits</text>
-<text x="28.0" y="74.0" font-size="15" fill="#9198a1" >Por mes, de marzo al 15 de diciembre de 2026</text>
+<text x="28.0" y="48.0" font-size="28" fill="#f0f6fc" font-weight="600">898 commits</text>
+<text x="28.0" y="74.0" font-size="15" fill="#9198a1" >Por mes, de marzo al 21 de diciembre de 2026</text>
 <line x1="44" x2="856" y1="262" y2="262" stroke="#30363d"/>
-<path d="M44.0,243.6 C74.1,246.9 104.1,252.1 134.2,253.4 C164.3,254.8 194.4,256.1 224.4,256.1 C254.5,256.1 284.6,254.2 314.7,251.5 C344.7,248.8 374.8,226.8 404.9,218.6 C435.0,210.4 465.0,203.4 495.1,198.8 C525.2,194.3 555.3,194.5 585.3,188.3 C615.4,182.1 645.5,112.0 675.6,112.0 C705.6,112.0 735.7,165.3 765.8,165.3 C795.9,165.3 825.9,158.3 856.0,154.8 L856,262 L44,262Z" fill="url(#g)"/>
-<path d="M44.0,243.6 C74.1,246.9 104.1,252.1 134.2,253.4 C164.3,254.8 194.4,256.1 224.4,256.1 C254.5,256.1 284.6,254.2 314.7,251.5 C344.7,248.8 374.8,226.8 404.9,218.6 C435.0,210.4 465.0,203.4 495.1,198.8 C525.2,194.3 555.3,194.5 585.3,188.3 C615.4,182.1 645.5,112.0 675.6,112.0 C705.6,112.0 735.7,165.3 765.8,165.3 C795.9,165.3 825.9,158.3 856.0,154.8" fill="none" stroke="#388bfd" stroke-width="3" stroke-linecap="round"/>
+<path d="M44.0,243.6 C74.1,246.9 104.1,252.1 134.2,253.4 C164.3,254.8 194.4,256.1 224.4,256.1 C254.5,256.1 284.6,254.2 314.7,251.5 C344.7,248.8 374.8,226.8 404.9,218.6 C435.0,210.4 465.0,203.4 495.1,198.8 C525.2,194.3 555.3,194.5 585.3,188.3 C615.4,182.1 645.5,112.0 675.6,112.0 C705.6,112.0 735.7,165.3 765.8,165.3 C795.9,165.3 825.9,149.5 856.0,141.6 L856,262 L44,262Z" fill="url(#g)"/>
+<path d="M44.0,243.6 C74.1,246.9 104.1,252.1 134.2,253.4 C164.3,254.8 194.4,256.1 224.4,256.1 C254.5,256.1 284.6,254.2 314.7,251.5 C344.7,248.8 374.8,226.8 404.9,218.6 C435.0,210.4 465.0,203.4 495.1,198.8 C525.2,194.3 555.3,194.5 585.3,188.3 C615.4,182.1 645.5,112.0 675.6,112.0 C705.6,112.0 735.7,165.3 765.8,165.3 C795.9,165.3 825.9,149.5 856.0,141.6" fill="none" stroke="#388bfd" stroke-width="3" stroke-linecap="round"/>
 <text x="44.0" y="288.0" font-size="14" fill="#9198a1" text-anchor="middle">mar</text>
 <circle cx="44.0" cy="243.6" r="5" fill="#388bfd" stroke="#0d1117" stroke-width="2"/>
 <text x="44.0" y="230.6" font-size="15" fill="#f0f6fc" text-anchor="middle" font-weight="600">28</text>
@@ -21,6 +21,6 @@
 <text x="675.6" y="99.0" font-size="15" fill="#f0f6fc" text-anchor="middle" font-weight="600">228</text>
 <text x="765.8" y="288.0" font-size="14" fill="#9198a1" text-anchor="middle">nov</text>
 <text x="856.0" y="288.0" font-size="14" fill="#9198a1" text-anchor="middle">dic</text>
-<circle cx="856.0" cy="154.8" r="5" fill="#388bfd" stroke="#0d1117" stroke-width="2"/>
-<text x="856.0" y="141.8" font-size="15" fill="#f0f6fc" text-anchor="middle" font-weight="600">163</text>
+<circle cx="856.0" cy="141.6" r="5" fill="#388bfd" stroke="#0d1117" stroke-width="2"/>
+<text x="856.0" y="128.6" font-size="15" fill="#f0f6fc" text-anchor="middle" font-weight="600">183</text>
 </svg>
